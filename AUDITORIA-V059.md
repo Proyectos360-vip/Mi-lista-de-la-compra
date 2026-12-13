@@ -20,3 +20,17 @@ Pruebas directas de funciones extraídas del HTML de la rama (V8):
 - PASS: sintaxis
 
 Pendiente: pruebas DOM/Chromium, publicación, recuperación de almacenamiento, identificador reservado general y compatibilidad de datos antiguos. No se pudo materializar el archivo de Library en el contenedor. No se han usado datos personales.
+
+## Continuación
+
+Correcciones de navegación, filtros, contexto de exportación y normalización de ID reservado de listas. Prueba de colisión de ID superada.
+
+Pruebas con almacenamiento simulado:
+- PASS: guardado normal
+- PASS: rechazo inválido
+- PASS: cuota agotada
+- PASS: rollback de edición
+- PASS: modo recuperación
+- PASS: sintaxis completa
+
+Pendiente: persistencia inmediata de normalización al cargar, importación real y pruebas DOM/Android. Producción sin cambios.
