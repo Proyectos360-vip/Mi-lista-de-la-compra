@@ -34,3 +34,12 @@ Pruebas con almacenamiento simulado:
 - PASS: sintaxis completa
 
 Pendiente: persistencia inmediata de normalización al cargar, importación real y pruebas DOM/Android. Producción sin cambios.
+
+## Persistencia y privacidad
+
+Normalización de ID reservado persistida al cargar mediante la ruta existente de migración. Pruebas sintéticas:
+- PASS: ID corregido y persistido
+- PASS: fallo de persistencia conserva original
+- PASS: JSON corrupto preservado
+- PASS: sin llamadas externas explícitas
+Revisión limitada al HTML; no se ha inventariado todo el repositorio ni su historial. Producción sin cambios.
