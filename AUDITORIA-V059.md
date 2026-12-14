@@ -43,3 +43,11 @@ Normalización de ID reservado persistida al cargar mediante la ruta existente d
 - PASS: JSON corrupto preservado
 - PASS: sin llamadas externas explícitas
 Revisión limitada al HTML; no se ha inventariado todo el repositorio ni su historial. Producción sin cambios.
+
+## Pruebas del manejador real de importación con almacenamiento y DOM simulados
+- PASS: importación válida
+- PASS: cancelación
+- PASS: JSON inválido
+- PASS: fallo copia previa
+- PASS: fallo guardado
+No se ha ejecutado en navegador real. Datos sintéticos exclusivamente.
