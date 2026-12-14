@@ -51,3 +51,10 @@ Revisión limitada al HTML; no se ha inventariado todo el repositorio ni su hist
 - PASS: fallo copia previa
 - PASS: fallo guardado
 No se ha ejecutado en navegador real. Datos sintéticos exclusivamente.
+
+## Finalización de compra: función real con estado sintético
+- PASS: finalización por sección
+- PASS: finalización general
+- PASS: cancelación
+- PASS: sección sin comprados
+Sin pruebas de interfaz en navegador.
