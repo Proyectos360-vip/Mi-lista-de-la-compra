@@ -58,3 +58,10 @@ No se ha ejecutado en navegador real. Datos sintéticos exclusivamente.
 - PASS: cancelación
 - PASS: sección sin comprados
 Sin pruebas de interfaz en navegador.
+
+## Gestión de productos: manejador real con DOM y commit simulados
+- PASS: alta de producto
+- PASS: edición conserva identidad y estado
+- PASS: cantidad y unidad
+- PASS: marca y nota
+No equivale a prueba de navegador ni persistencia integrada.
