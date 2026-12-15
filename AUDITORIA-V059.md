@@ -65,3 +65,10 @@ Sin pruebas de interfaz en navegador.
 - PASS: cantidad y unidad
 - PASS: marca y nota
 No equivale a prueba de navegador ni persistencia integrada.
+
+## Gestión de listas: funciones reales con estado y commit simulados
+- PASS: reordenación
+- PASS: eliminación conserva otra lista
+- PASS: eliminación conserva catálogo
+- PASS: retorno a general
+Pendiente: creación, renombrado, cambios de estado y pruebas integradas en navegador.
