@@ -72,3 +72,11 @@ No equivale a prueba de navegador ni persistencia integrada.
 - PASS: eliminación conserva catálogo
 - PASS: retorno a general
 Pendiente: creación, renombrado, cambios de estado y pruebas integradas en navegador.
+
+## Creación, renombrado y eliminación
+Pruebas de fragmentos reales con estado y commit simulados:
+- PASS: crear lista
+- PASS: renombrar sin perder contenido
+- PASS: eliminar producto y referencias
+- PASS: conservar producto ajeno
+Sin prueba integrada de navegador.
