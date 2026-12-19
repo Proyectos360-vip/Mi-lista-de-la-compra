@@ -80,3 +80,11 @@ Pruebas de fragmentos reales con estado y commit simulados:
 - PASS: eliminar producto y referencias
 - PASS: conservar producto ajeno
 Sin prueba integrada de navegador.
+
+## Independencia de listas
+Pruebas de renderPersonal y sus callbacks con DOM y commit simulados:
+- PASS: marcar comprado en lista
+- PASS: finalizar lista
+- PASS: otra lista intacta
+- PASS: general intacta
+Primer intento falló por falta de style en el DOM simulado; corregido el entorno de prueba, no el código de aplicación. Sin navegador real.
