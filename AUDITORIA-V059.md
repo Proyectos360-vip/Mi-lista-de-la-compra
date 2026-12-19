@@ -88,3 +88,9 @@ Pruebas de renderPersonal y sus callbacks con DOM y commit simulados:
 - PASS: otra lista intacta
 - PASS: general intacta
 Primer intento falló por falta de style en el DOM simulado; corregido el entorno de prueba, no el código de aplicación. Sin navegador real.
+
+## Exportación de texto
+- PASS: exportación general excluye inactivos
+- PASS: exportación personal independiente
+- PASS: cantidad personal
+Prueba de función real con datos sintéticos; portapapeles y compartir nativos pendientes.
